@@ -1,0 +1,28 @@
+{
+  "name": "pom-vault-server",
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "migrate:all": "node src/db/migrate.js && node src/db/migrate-chats.js && node src/db/migrate-merge.js && node src/db/migrate-email.js && node src/db/migrate-apikeys.js && node src/db/migrate-security.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "googleapis": "^171.4.0",
+    "helmet": "^7.1.0",
+    "imap": "^0.8.19",
+    "jsonwebtoken": "^9.0.2",
+    "mailparser": "^3.6.9",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.11.3",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

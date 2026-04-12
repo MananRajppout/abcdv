@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(find /c/Users/abdulmnan/Downloads/pom-vault-nextjs/pom-nextjs/client/src -type f \\\\\\( -name \"*.ts\" -o -name \"*.tsx\" \\\\\\) -exec grep -l \"chat\\\\|Chat\\\\|message\\\\|Message\" {} \\\\;)",
+      "Bash(npx next:*)",
+      "Bash(node -e ':*)",
+      "Bash(find \"c:/Users/abdulmnan/Downloads/pom-vault-nextjs/pom-nextjs/server/src/routes\" -name \"*.js\" -exec grep -l \"export.js\" {} \\\\;)",
+      "Bash(grep -v \"js$\")",
+      "Bash(grep \"/api/settings/audit\\\\|/api/settings/activity\" \"c:/Users/abdulmnan/Downloads/pom-vault-nextjs/pom-nextjs/client/src/app/dashboard/\"*.tsx)",
+      "Bash(nslookup ep-old-math-am8kq4tn-pooler.c-5.us-east-1.aws.neon.tech)"
+    ]
+  }
+}
